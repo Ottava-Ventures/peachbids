@@ -4,3 +4,4 @@
 exclude:
   - scripts
   - data
+  - README.md
