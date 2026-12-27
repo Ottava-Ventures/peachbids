@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PeachBids — Georgia cleaning and grounds bids in your inbox</title>
-<meta name="description" content="Open Georgia janitorial and grounds bids from public portals, checked each weekday. Join the waitlist for a short list of new bids once we launch.">
+<title>PeachBids | Georgia cleaning and grounds bids in your inbox</title>
+<meta name="description" content="Open Georgia janitorial and grounds bids from 53 public portals, checked each weekday. Sign up for the free Monday sample or subscribe to the weekday digest.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -13,8 +13,8 @@
 <link rel="canonical" href="https://peachbids.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://peachbids.com/">
-<meta property="og:title" content="PeachBids — Georgia cleaning and grounds bids in your inbox">
-<meta property="og:description" content="Open Georgia janitorial and grounds bids from public portals, checked each weekday. Join the waitlist for a short list of new bids once we launch.">
+<meta property="og:title" content="PeachBids | Georgia cleaning and grounds bids in your inbox">
+<meta property="og:description" content="Open Georgia janitorial and grounds bids from 53 public portals, checked each weekday. Sign up for the free Monday sample or subscribe to the weekday digest.">
 <meta property="og:image" content="https://peachbids.com/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -222,34 +222,164 @@ footer .ct a:focus-visible{outline-offset:-7px;border-radius:14px}
 @media(max-width:767px) and (max-height:700px){
   .hero .signup{padding:8px}
 }
+
+/* 2026-12-26 Feedback updates: clean non-wrapping header nav, comparison section, pricing card, wider desktop FAQ. Zero existing font sizes shrunk (t467u). */
+.hnav{display:none;align-items:center;gap:24px}
+.hnav a{color:rgba(255,255,255,.88);text-decoration:none;font-size:1rem;font-weight:500;white-space:nowrap;padding:10px 4px;min-height:44px;display:inline-flex;align-items:center;transition:color .15s}
+.hnav a:hover{color:#fff}
+.hnav a:focus-visible{outline:2px solid var(--peach);outline-offset:2px;border-radius:4px}
+.hright{display:flex;align-items:center;gap:20px}
+@media(min-width:768px){.hnav{display:flex}header .btn{display:inline-flex}}
+
+/* Registry vs PeachBids comparison section */
+.cmp{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.cmp-hd{max-width:46rem;margin:0 0 32px}
+.cmp-hd h2{margin:0 0 12px;color:var(--navy)}
+.cmp-hd p{margin:0;color:var(--muted);font-size:1.125rem;line-height:1.55}
+.cmp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:900px){.cmp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
+.cmp-card{border-radius:var(--r);padding:28px;border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column}
+.cmp-card.pb{background:var(--navy);border-color:var(--navy);color:#fff}
+.cmp-top{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:0 0 20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.cmp-card.pb .cmp-top{border-bottom-color:rgba(255,255,255,.14)}
+.cmp-top h3{margin:0;font-size:1.25rem;line-height:1.25;color:var(--navy)}
+.cmp-card.pb .cmp-top h3{color:#fff}
+.pill{display:inline-flex;align-items:center;padding:4px 12px;border-radius:999px;font-size:.875rem;font-weight:600;white-space:nowrap;background:var(--line-2);color:var(--ink)}
+.cmp-card.pb .pill{background:var(--peach);color:#1A1210}
+.cmp-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.cmp-list li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-size:1rem;line-height:1.5;color:var(--muted)}
+.cmp-card.pb .cmp-list li{color:rgba(255,255,255,.92)}
+.cmp-list strong{color:var(--ink);font-weight:600}
+.cmp-card.pb .cmp-list strong{color:#fff}
+.cmp-ic{width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.875rem;font-weight:700;margin-top:2px;background:var(--line-2);color:var(--muted)}
+.cmp-card.pb .cmp-ic{background:rgba(240,138,93,.22);color:var(--peach-l)}
+.cmp-list a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.cmp-limit{margin:24px 0 0;padding:16px 20px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line);font-size:1rem;line-height:1.55;color:var(--muted)}
+.cmp-limit strong{color:var(--ink)}
+.cmp-limit a{color:var(--navy);font-weight:600;text-underline-offset:3px}
+
+/* Founding Member Pricing + 1-Bid Weekly Sample section */
+.pricing{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.pr-hd{max-width:44rem;margin:0 0 32px}
+.pr-hd h2{margin:0 0 12px;color:var(--navy)}
+.pr-hd p{margin:0;color:var(--muted);font-size:1.125rem;line-height:1.55}
+.pr-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:stretch}
+@media(min-width:960px){.pr-grid{grid-template-columns:1.35fr 1fr;gap:28px}}
+.pr-card{border-radius:var(--r);padding:32px 28px;border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column}
+.pr-card.founding{background:var(--navy);border-color:var(--navy);color:#fff}
+.pr-cap{display:inline-flex;align-self:flex-start;padding:4px 12px;border-radius:999px;font-size:.875rem;font-weight:600;background:rgba(240,138,93,.22);color:var(--peach-l);margin:0 0 14px}
+.pr-card:not(.founding) .pr-cap{background:var(--line-2);color:var(--ink)}
+.pr-card h3{margin:0 0 8px;font-size:1.5rem;line-height:1.2;color:var(--navy)}
+.pr-card.founding h3{color:#fff}
+.pr-sub{margin:0 0 22px;font-size:1rem;line-height:1.5;color:var(--muted)}
+.pr-card.founding .pr-sub{color:rgba(255,255,255,.86)}
+.pr-tiers{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:0 0 22px}
+@media(min-width:520px){.pr-tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pr-tier{padding:16px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
+.pr-tier.best{background:rgba(240,138,93,.14);border-color:var(--peach)}
+.pr-tlabel{font-size:.875rem;font-weight:600;letter-spacing:.02em;text-transform:uppercase;color:var(--peach-l);margin:0 0 4px}
+.pr-tval{font-size:1.5rem;font-weight:700;color:#fff;margin:0 0 4px;line-height:1.2}
+.pr-tnote{font-size:.9375rem;color:rgba(255,255,255,.82);margin:0;line-height:1.4}
+.pr-free-price{font-size:1.75rem;font-weight:700;color:var(--navy);margin:0 0 4px;line-height:1.2}
+.pr-free-sub{font-size:1rem;color:var(--muted);margin:0 0 20px}
+.pr-feats{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}
+.pr-feats li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;align-items:start;font-size:1rem;line-height:1.45;color:var(--muted)}
+.pr-card.founding .pr-feats li{color:rgba(255,255,255,.92)}
+.pr-chk{color:var(--acc);font-weight:700}
+.pr-card.founding .pr-chk{color:var(--peach)}
+.pr-renew{margin:auto 0 14px;padding:12px 14px;border-radius:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:.9375rem;line-height:1.45;color:rgba(255,255,255,.92)}
+.pr-card .btn{width:100%}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:0 24px;border-radius:var(--r);border:2px solid var(--navy);background:transparent;color:var(--navy);font-weight:600;font-size:1rem;text-decoration:none;transition:background .15s,color .15s;margin-top:auto}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-outline:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pr-fine{margin:14px 0 0;font-size:.9375rem;line-height:1.45;color:rgba(255,255,255,.78)}
+.pr-fine a{color:var(--peach-l);text-underline-offset:3px}
+.pr-breakeven{margin:20px 0 0;font-size:1rem;line-height:1.5;color:var(--muted)}
+
+/* Widen desktop FAQ (removes large 400px empty left column) */
+@media(min-width:1024px){
+  .faq .wrap{grid-template-columns:220px minmax(0,1fr);column-gap:48px}
+  .faq details p,.faq details .ans p,.faq details ul{max-width:68ch}
+}
+
+.pr-ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:4px}.pr-ctas .btn{width:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 14px;white-space:nowrap}.pr-ctas .btn-sub{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28)}.pr-ctas .btn-sub:hover{background:rgba(255,255,255,.16)}@media(max-width:600px){.pr-ctas{grid-template-columns:1fr}}
+/* 2026-12-27 post-Prove fixes: line length, tap targets, focus contrast, fold, spacing scale. No font size reduced (t467u). */
+@media(min-width:768px){
+.cmp-hd p{max-width:640px}
+.cmp-limit{max-width:600px}
+.cmp-list li>span{max-width:540px}
+.pr-hd p{max-width:640px}
+.pr-breakeven{max-width:540px}
+.pr-card .pr-sub,.pr-card .pr-renew,.pr-card .pr-fine,.pr-card .pr-feats li>span{max-width:530px}
+.faq details p,.faq details .ans p,.faq details ul,.faq details .ans ul{max-width:572px}
+}
+.cmp-list a,.cmp-limit a,.pr-fine a{display:inline-block;min-height:44px;line-height:44px;padding-block:0;margin-block:0}
+.cmp-list li,.cmp-limit,.pr-fine{line-height:2.75}
+.hero .fine a{display:inline-block;min-height:44px;line-height:44px;padding-block:0}
+footer .ct a{display:inline-block;padding:12px;margin:-12px;line-height:24px}
+.cmp-card.pb a:focus-visible,.pr-card.founding a:focus-visible,.pr-card.founding .btn:focus-visible{outline-color:#fff}
+.see-sources:focus-visible{outline:3px solid #14213A;outline-offset:2px;box-shadow:0 0 0 2px #fff}
+.skip:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #fff,0 0 0 9px #14213A}
+@media(max-width:767px){.pr-tlabel,.pr-tnote,.pr-renew,.pr-fine{font-size:1rem}}
+@media(min-width:361px) and (max-width:767px){.hero .signup{margin-top:8px}}
+@media(max-width:360px) and (max-height:600px){
+header,header .wrap{height:48px}
+.hero h1{line-height:1}
+.hero .sub{line-height:1.25}
+.hero .signup{padding:4px 8px}
+.hero .signup label{margin-bottom:4px}
+}
+@media(min-width:768px) and (max-width:1023px){
+.wcard{grid-template-columns:minmax(0,1fr)}
+.wn p:last-of-type{max-width:608px}
+.wbs{max-width:448px}
+}
+@media(min-width:1024px) and (max-width:1199px){
+.wcard{grid-template-columns:minmax(0,1fr)}
+.wn p:last-of-type{max-width:608px}
+.wbs{max-width:448px}
+}
+@media(min-width:1200px){
+.wcard{grid-template-columns:minmax(0,1fr) 320px}
+.wn p:last-of-type{max-width:608px}
+}
+
+.cmp-list a:focus-visible,.pr-fine a:focus-visible{outline-color:#fff;outline-offset:2px}
+.cmp-limit a:focus-visible{outline:3px solid #0f1a2b;outline-offset:2px}
+.pr-fine a:focus-visible{border-radius:0}
+.hero .fine a:focus-visible{outline-color:#fff;outline-offset:1px}
+.see-sources:focus-visible{outline:3px solid #14213A;outline-offset:-9px;box-shadow:none;border-radius:2px}
+.pr-fine a{padding-inline:8px;margin-right:4px}
+@media(max-width:390px){#cmp-h{overflow-wrap:normal}}
+.asof-keep{white-space:nowrap}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PeachBids","url":"https://peachbids.com/","logo":"https://peachbids.com/apple-touch-icon.png","email":"hello@peachbids.com","parentOrganization":{"@type":"Organization","name":"Ottava Ventures LLC"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Are you affiliated with the State of Georgia?", "acceptedAnswer": {"@type": "Answer", "text": "No. Details are on our Privacy & disclosures page."}}, {"@type": "Question", "name": "When does it launch, and what will it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Paid subscriptions are planned to open December 16, 2026. Waitlist members hear first.\nFounding Member pricing is $29.99 a month or $249 a year, for the first 30 paid subscriptions (monthly and yearly combined). Subscriptions renew automatically until you cancel. Our Terms of Service explain how Founding Member pricing and renewal work."}}, {"@type": "Question", "name": "How is this different from the state registry?", "acceptedAnswer": {"@type": "Answer", "text": "The registry is our main source. Suppliers who register with the state can also get the registry’s own email alerts, matched to the commodity codes they choose. PeachBids will add:\n21 county and city bid pages, where bids under $100,000 don’t have to go to the registry\nCleaning and grounds work only, with duplicates removed\nScope and any mandatory pre-bid meeting listed in the posting, on each listing\nA note in the next email if we see that a deadline moved or a bid was canceled\nThe full source list is on our coverage page."}}, {"@type": "Question", "name": "Will I get bids from large metro counties and cities?", "acceptedAnswer": {"@type": "Answer", "text": "Some agencies post bids on vendor platforms PeachBids doesn’t read. Georgia law requires counties, cities and school boards to post bids for goods or services of $100,000 or more on the state registry, which we read every weekday. Other bids posted only on those platforms won’t appear, so check the agencies you bid with directly."}}, {"@type": "Question", "name": "Which areas will you cover, and can I choose?", "acceptedAnswer": {"@type": "Answer", "text": "Georgia only to start.\nNot at launch."}}, {"@type": "Question", "name": "Will you help write bids?", "acceptedAnswer": {"@type": "Answer", "text": "No. Each listing will link to the original posting. We don’t write bids or give legal advice."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PeachBids","legalName":"Ottava Ventures LLC","url":"https://peachbids.com/","email":"hello@peachbids.com","areaServed":{"@type":"State","name":"Georgia"},"address":{"@type":"PostalAddress","streetAddress":"2700 Cumberland Pkwy SE, Ste 410 #229","addressLocality":"Atlanta","addressRegion":"GA","postalCode":"30339","addressCountry":"US"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are you affiliated with the State of Georgia?","acceptedAnswer":{"@type":"Answer","text":"No. We're a private, independent service operated by Ottava Ventures LLC, not affiliated with or endorsed by the State of Georgia or any government agency. Full details are on our Privacy & disclosures page."}},{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Founding Member pricing ($14.95/month or $149/year) is available for the first 30 paid subscriptions (monthly and yearly combined) and stays locked while your subscription remains active without a break. Subscriptions renew automatically until you cancel, and yearly plans include a 30–60 day renewal reminder. See our Terms of Service for full renewal and 7-day refund details."}},{"@type":"Question","name":"How is this different from the state registry?","acceptedAnswer":{"@type":"Answer","text":"The state registry is our main source, and suppliers can get free state alerts based on the commodity codes they choose. PeachBids adds 52 local public bid pages (counties, cities, school districts, and local authorities) where bids under $100,000 don't have to go to the registry, filters to cleaning and grounds work only with duplicates removed, shows a one-line scope, due date, and days left on each listing, and lists every source checked and reached each morning."}},{"@type":"Question","name":"Will I get bids from large metro counties and cities?","acceptedAnswer":{"@type":"Answer","text":"Some agencies post bids on vendor platforms PeachBids doesn't read. Georgia law requires counties, cities and school boards to post bids for goods or services of $100,000 or more on the state registry, which we read every weekday. Other bids posted only on those platforms won't appear, so check the agencies you bid with directly."}},{"@type":"Question","name":"Which areas do you cover, and can I choose?","acceptedAnswer":{"@type":"Answer","text":"We cover Georgia only. You can't filter by county at launch."}},{"@type":"Question","name":"Will you help write bids?","acceptedAnswer":{"@type":"Answer","text":"No. Each listing links to the original posting. We don't write bids or give legal advice."}}]}</script>
 </head><body class="has-dock"><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="mark" href="./" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a><a class="btn sm" href="#signup">Join the waitlist</a></div></header>
+<header><div class="wrap"><a class="mark" href="./" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a><div class="hright"><nav class="hnav" aria-label="Primary"><a href="coverage/">Coverage</a><a href="guide/">Bid Guide</a><a href="#pricing">Pricing</a></nav><a class="btn sm" href="#signup">Join the waitlist</a></div></div></header>
 <main id="main">
 <div class="wrap stage">
 <section class="hero" aria-labelledby="h1">
 <p class="eyebrow">Georgia · Janitorial &amp; Grounds</p>
-<h1 id="h1"><span class="l1"><span class="nw">Georgia cleaning</span> &amp; <span class="nw">grounds bids.</span></span> <span class="l2">Tracked daily.</span> <span class="l3">Straight to your inbox.</span></h1>
-<p class="sub">PeachBids scans Georgia public portals every weekday for open janitorial, custodial, and landscaping work&mdash;and, once we launch, will send you a short list of the new and open bids. Join the waitlist for early&nbsp;access.</p>
+<h1 id="h1"><span class="l1"><span class="nw">Georgia cleaning</span> &amp; <span class="nw">grounds bids.</span></span> <span class="l2">Tracked every weekday.</span> <span class="l3">Straight to your inbox.</span></h1>
+<p class="sub">PeachBids checks 53 Georgia public bid sources every weekday for open janitorial, custodial, and landscaping work, and sends one short morning list of new and open bids with direct links to each agency&nbsp;posting.</p>
 <div class="signup" id="signup"><form action="https://buttondown.com/api/emails/embed-subscribe/peachbids" method="post"><label class="fl" for="bd-email">Email address</label><input class="fi" id="bd-email" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="you@company.com"><input type="hidden" value="1" name="embed"><button class="btn" type="submit" data-hero-cta>Join the waitlist</button></form></div>
-<p class="fine"><strong>Launching soon.</strong> Waitlist members get a free weekly sample of open bids once it starts. We’ll email a link to confirm; unsubscribe any time. <a href="privacy/">Privacy &amp; disclosures</a></p>
+<p class="fine"><strong>Free weekly sample:</strong> 1 real open Georgia bid every Monday plus our weekly open-bid count from the state registry and Gwinnett County. We’ll email a link to confirm; unsubscribe any time. <a href="privacy/">Privacy &amp; disclosures</a></p>
 <p class="for">Built for owner-operators and small janitorial and grounds&nbsp;firms.</p>
 </section>
 <section class="how" aria-labelledby="how">
-<h2 id="how"><span class="h2a">One morning list.</span><span class="h2n">22 sources.</span></h2>
-<div class="lead"><p>Many Georgia cities, counties, and school districts post bids on their own websites, while their bids for goods or services of <strong class="nw">$100,000 or more</strong> must also go on the state registry.</p><p>PeachBids checks the state registry alongside <strong>21 local county and city bid pages</strong> each <span style="white-space:nowrap">weekday&mdash;so,</span> once we launch, major metro and school district bids can appear right next to smaller local jobs in one list.</p></div>
+<h2 id="how"><span class="h2a">One morning list.</span><span class="h2n">53 sources.</span></h2>
+<div class="lead"><p>Many Georgia cities, counties, and school districts post bids on their own websites, while their bids for goods or services of <strong class="nw">$100,000 or more</strong> must also go on the state registry.</p><p>PeachBids checks the state registry alongside <strong>52 local public bid pages</strong> each weekday, covering counties, cities, school districts, and local authorities. Major metro and school district bids appear right next to smaller local jobs in one list.</p></div>
 <ol class="calls">
-<li><span class="num" aria-hidden="true">1</span><div><h3>We check Georgia public bid postings each weekday.</h3><p>The state registry plus 21 county and city bid pages, all listed on our <a href="coverage/">coverage page</a>.</p></div></li>
-<li><span class="num" aria-hidden="true">2</span><div><h3>We’ll pick out cleaning and grounds work and remove duplicates.</h3><p>Janitorial, custodial, floor care, landscaping and grounds maintenance.</p></div></li>
-<li><span class="num" aria-hidden="true">3</span><div><h3>You’ll get one short list every weekday morning.</h3><p>Including days with nothing new. Unsubscribe any time.</p></div></li>
+<li><span class="num" aria-hidden="true">1</span><div><h3>We check Georgia public bid postings each weekday.</h3><p>The state registry plus 52 local public bid pages, all listed on our <a href="coverage/">coverage page</a>.</p></div></li>
+<li><span class="num" aria-hidden="true">2</span><div><h3>We pick out cleaning and grounds work and remove duplicates.</h3><p>Janitorial, custodial, floor care, landscaping and grounds maintenance.</p></div></li>
+<li><span class="num" aria-hidden="true">3</span><div><h3>You get one short list every weekday morning.</h3><p>Including days with nothing new. Unsubscribe any time.</p></div></li>
 </ol>
-<h2 id="incl" class="inclh">What the weekday list will include</h2><ul class="cards" aria-labelledby="incl"><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v3"/></svg></span><h3>Scope and the dates that can disqualify you</h3><p>A one-line scope and any mandatory <span class="nw">pre-bid</span> meeting listed in the posting, shown next to the due date.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg></span><h3>Changes after we send</h3><p>If we see that an agency has moved a deadline or canceled a bid we sent you, we’ll note it in the next email.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Proof that we checked</h3><p>How many sources we checked that morning, and each listing’s source.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg></span><h3>Grouped by trade</h3><p>Duplicates removed, days left to bid, a link to each original posting.</p></li></ul></section>
+<h2 id="incl" class="inclh">What the weekday list includes</h2><ul class="cards" aria-labelledby="incl"><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 14v3"/></svg></span><h3>Scope and due dates at a glance</h3><p>A one-line scope, due date, and days left to bid on each listing, with a direct link to the original posting.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8M4 4v4h4M4 13a8 8 0 0 0 14.3 4.9L20 16M20 20v-4h-4"/></svg></span><h3>Direct link to every original posting</h3><p>Every listing links straight to the agency’s own bid page so you can check the full packet, addenda, and eligibility rules.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Proof that we checked</h3><p>How many sources we checked that morning, and each listing’s source.</p></li><li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg></span><h3>Grouped by trade</h3><p>Duplicates removed, days left to bid, a link to each original posting.</p></li></ul></section>
 <div class="phone-wrap"><div class="screen digest sample-showcase" role="group" aria-labelledby="sample-label">
 <p class="sample" id="sample-label">Example layout · Sample&nbsp;data</p>
 <div class="sr-copy">
-<p class="subj">1 new, 1 update, 1 closing in 7 days</p><div class="from"><b>PeachBids</b>, <span class="fromk">Weekday bid list</span></div><p class="cov"><b>Coverage today:</b> 22 sources checked at <span class="nw">6:45 AM ET</span>, 22 reached.</p>
+<p class="subj">2 new, 0 updates, 0 closing in 7 days</p><div class="from"><b>PeachBids</b>, <span class="fromk">Weekday bid list</span></div><p class="cov"><b>Coverage today:</b> 53 sources checked at <span class="nw">6:45 AM ET</span>, 53 reached.</p>
 </div>
 <div class="sample-frame">
 <picture>
@@ -259,22 +389,107 @@ footer .ct a:focus-visible{outline-offset:-7px;border-radius:14px}
 <a class="see-sources" href="coverage/" aria-label="See sources"></a>
 </div>
 <div class="sr-copy">
-<p class="tgh">JANITORIAL &amp; CUSTODIAL, <span class="tgc">2 bids</span></p><div class="mc"><p class="mh"><span class="bdg upd">Deadline moved</span>, <span class="dl">12 days left</span></p><p class="mt">Custodial Services, <span class="nw">Six Elementary Schools</span></p><p class="ma"><span class="nw">Harlow County School District</span><br><span class="mono">RFP&nbsp;26‑014</span></p><p class="md">Now due <b>Tue, Dec 1</b> <span class="was nw">(was Nov 24)</span></p><p class="mrow"><span class="mk">Scope</span>: <span class="mv">Daily custodial, <span class="nw">6 schools,</span> <span class="nw">school-year schedule</span></span></p><p class="mrow"><span class="mk">Source</span>: <span class="mv">Georgia <span class="nw">Procurement Registry</span></span></p><p class="mbtn">Original posting ↗</p></div><div class="mc"><p class="mh"><span class="bdg new">New</span>, <span class="dl soon">6 days left</span></p><p class="mt">Custodial Services for Administrative Buildings</p><p class="ma"><span class="nw">City of Ashby Ridge</span><br><span class="nw"><span class="mono">ITB&nbsp;26‑031</span> · Metro Atlanta</span></p><p class="md">Due <b>Wed, Nov 25</b></p><p class="mrow"><span class="mk">Pre-bid</span>: <span class="mv"><b class="mand">Mandatory</b> · <span class="nw">Mon, Nov 23</span></span></p><p class="mrow"><span class="mk">Source</span>: <span class="mv">City of Ashby Ridge bid page</span></p><p class="mbtn">Original posting ↗</p></div><p class="sfoot">Always confirm scope, licensing and eligibility requirements on the original posting.</p>
+<p class="tgh">JANITORIAL &amp; CUSTODIAL, <span class="tgc">1 bid</span></p><div class="mc"><p class="mh"><span class="bdg new">New</span>, <span class="dl">12 days left</span></p><p class="mt">Custodial Services, <span class="nw">Six Elementary Schools</span></p><p class="ma"><span class="nw">Harlow County School District</span></p><p class="md">Due <b>Tue, Jan 12</b></p><p class="mrow"><span class="mk">Scope</span>: <span class="mv">Daily custodial, <span class="nw">6 schools</span></span></p><p class="mrow"><span class="mk">Source</span>: <span class="mv">Georgia <span class="nw">Procurement Registry</span></span></p><p class="mbtn">Original posting ↗</p></div><p class="tgh">LANDSCAPING &amp; GROUNDS, <span class="tgc">1 bid</span></p><div class="mc"><p class="mh"><span class="bdg new">New</span>, <span class="dl soon">6 days left</span></p><p class="mt">Grounds Maintenance for <span class="nw">Administrative Buildings</span></p><p class="ma"><span class="nw">City of Ashby Ridge</span></p><p class="md">Due <b>Wed, Jan 6</b></p><p class="mrow"><span class="mk">Scope</span>: <span class="mv">Mowing and bed care</span></p><p class="mrow"><span class="mk">Source</span>: <span class="mv">City of Ashby Ridge bid page</span></p><p class="mbtn">Original posting ↗</p></div><p class="sfoot">Always confirm scope, licensing and eligibility requirements on the original posting.</p>
 </div>
-</div><p class="asof"><!-- ASOF:START -->We check 22 Georgia sources each weekday. <span class="asof-d">As of Fri, Dec&nbsp;4:</span> 7 open cleaning and grounds bids from two of them, the state registry and Gwinnett County’s bid&nbsp;page.<!-- ASOF:END --></p></div>
+</div><p class="asof"><!-- ASOF:START -->We check 53 Georgia sources each weekday. <span class="asof-keep"><span class="asof-d">As of Fri, Dec&nbsp;25:</span> 10 open</span> cleaning and grounds bids from two of them, the state registry and Gwinnett County’s bid&nbsp;page.<!-- ASOF:END --></p></div>
 </div>
+
+<section class="cmp" id="compare" aria-labelledby="cmp-h">
+<div class="wrap">
+<div class="cmp-hd">
+<h2 id="cmp-h">Georgia Procurement Registry vs. PeachBids</h2>
+<p>The state registry is free, and it’s our main source. Here is what changes when you stop searching it by hand.</p>
+</div>
+<div class="cmp-grid">
+<div class="cmp-card">
+<div class="cmp-top"><h3>State Registry Alone</h3><span class="pill">Manual DIY</span></div>
+<ul class="cmp-list">
+<li><span class="cmp-ic" aria-hidden="true">&minus;</span><span>Legally required for local bids of <strong>$100,000 or more</strong> (O.C.G.A. &sect; 36-80-27)</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&minus;</span><span><strong>Bids under $100,000</strong> may appear only on an agency’s own site</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&minus;</span><span>State email alerts depend on the <strong>commodity codes</strong> you choose</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&minus;</span><span>The results table shows title, agency, and dates. You must open each posting to check <strong>scope and meeting requirements</strong></span></li>
+</ul>
+</div>
+<div class="cmp-card pb">
+<div class="cmp-top"><h3>PeachBids Weekday Digest</h3><span class="pill">Cleaning &amp; grounds only</span></div>
+<ul class="cmp-list">
+<li><span class="cmp-ic" aria-hidden="true">&#10003;</span><span><strong>State registry + 52 local public bid pages</strong>, listed on our <a href="coverage/">coverage page</a> (counties, cities, school districts, and local authorities)</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&#10003;</span><span><strong>Cleaning and grounds only</strong> (janitorial, custodial, floor care, landscaping, grounds maintenance), with duplicates removed</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&#10003;</span><span><strong>One-line scope, due date, and days left</strong> on each listing</span></li>
+<li><span class="cmp-ic" aria-hidden="true">&#10003;</span><span><strong>Morning proof of coverage</strong> showing how many sources we checked and reached, even on quiet days</span></li>
+</ul>
+</div>
+</div>
+<p class="cmp-limit"><strong>Honest limits:</strong> We don’t check every Georgia agency or vendor platform. See every source we monitor on our <a href="coverage/">Coverage page</a>, or read our <a href="guide/">Georgia Bid Guide</a> for how state and local bidding rules work.</p>
+</div>
+</section>
+
+<section class="pricing" id="pricing" aria-labelledby="pr-h">
+<div class="wrap">
+<div class="pr-hd">
+<h2 id="pr-h">Simple Founding Member Pricing</h2>
+<p>Start with the free weekly sample, or lock in Founding Member pricing for the weekday morning digest.</p>
+</div>
+<div class="pr-grid">
+<div class="pr-card founding">
+<span class="pr-cap">First 30 paid subscribers</span>
+<h3>Founding Member</h3>
+<p class="pr-sub">Lock in your Founding Member rate for as long as your subscription stays active without a break.</p>
+<div class="pr-tiers">
+<div class="pr-tier">
+<p class="pr-tlabel">Monthly</p>
+<p class="pr-tval">$14.95 / mo</p>
+<p class="pr-tnote">Billed monthly · cancel anytime</p>
+</div>
+<div class="pr-tier best">
+<p class="pr-tlabel">Yearly · Best value</p>
+<p class="pr-tval">$149 / yr</p>
+<p class="pr-tnote">$12.42/mo billed annually · Save $30.40/yr</p>
+</div>
+</div>
+<ul class="pr-feats">
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>State registry + 52 local Georgia public bid pages</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Weekday 6:45 AM ET digest (including quiet-day proof)</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Cleaning &amp; grounds only, duplicates removed</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Direct link to every original agency posting</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Cancel within 7 days of your first payment for a full refund</span></li>
+</ul>
+<p class="pr-renew"><strong>Automatic renewal:</strong> Renews automatically at your selected plan rate until you cancel. Yearly plans include a 30–60 day renewal reminder.</p>
+<div class="pr-ctas"><a class="btn btn-sub" href="https://buy.stripe.com/28EaEXf5d5x95r2b6B6c000" rel="noopener" aria-label="Subscribe · $14.95/mo (opens Stripe checkout)">Subscribe · $14.95/mo</a><a class="btn" href="https://buy.stripe.com/28EaEX7CL6Bd9Hi5Mh6c001" rel="noopener" aria-label="Subscribe · $149/yr (opens Stripe checkout)">Subscribe · $149/yr</a></div>
+<p class="pr-fine">Payments processed securely by Stripe. Cancel anytime via email or our <a href="support/">Support page</a>. Offer closes after the first 30 paid subscribers (monthly and yearly combined).</p>
+</div>
+
+<div class="pr-card">
+<span class="pr-cap">Free · No card required</span>
+<h3>Weekly Sample</h3>
+<p class="pr-sub">See our real format before you pay for the weekday list.</p>
+<p class="pr-free-price">$0</p>
+<p class="pr-free-sub">Sent every Monday morning</p>
+<ul class="pr-feats">
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span><strong>1 real open Georgia bid</strong> each week with direct agency link</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Weekly count of open cleaning &amp; grounds bids from the state registry and Gwinnett County</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Same clean layout as the paid weekday digest</span></li>
+<li><span class="pr-chk" aria-hidden="true">&#10003;</span><span>Double opt-in; one-click unsubscribe anytime</span></li>
+</ul>
+<a class="btn-outline" href="#signup">Join the waitlist</a>
+</div>
+</div>
+<p class="pr-breakeven">At $75/hr, the yearly plan pays for itself if it saves you 10 minutes a month.</p>
+</div>
+</section>
+
 <section class="faq" aria-labelledby="faq"><div class="wrap">
 <h2 id="faq">Questions</h2>
 <div class="qs">
-<details><summary><h3>Are you affiliated with the State of&nbsp;Georgia?</h3></summary><p>No. Details are on our <a href="privacy/">Privacy &amp; disclosures</a>&nbsp;page.</p></details>
-<details><summary><h3>When does it launch, and what will it cost?</h3></summary><div class="ans"><p>Paid subscriptions are planned to open December 16, 2026. Waitlist members hear first.</p><p>Founding Member pricing is <span class="nw">$29.99</span> a month or <span class="nw">$249</span> a year, for the first 30 paid subscriptions (monthly and yearly combined). Subscriptions renew automatically until you cancel. Our <a href="/terms/">Terms of Service</a> explain how Founding Member pricing and renewal work.</p></div></details>
-<details><summary><h3>How is this different from the state&nbsp;registry?</h3></summary><div class="ans"><p>The registry is our main source. Suppliers who register with the state can also get the registry’s own email alerts, matched to the commodity codes they choose. PeachBids will add:</p><ul><li>21 county and city bid pages, where bids under $100,000 don’t have to go to the registry</li><li>Cleaning and grounds work only, with duplicates removed</li><li>Scope and any mandatory <span class="nw">pre-bid</span> meeting listed in the posting, on each listing</li><li>A note in the next email if we see that a deadline moved or a bid was canceled</li></ul><p>The full source list is on our <a href="coverage/">coverage page</a>.</p></div></details>
+<details><summary><h3>Are you affiliated with the State of&nbsp;Georgia?</h3></summary><p>No. We’re a private, independent service operated by <span class="keep">Ottava&nbsp;Ventures&nbsp;LLC</span>, not affiliated with or endorsed by the State of Georgia or any government agency. Full details are on our <a href="privacy/">Privacy &amp; disclosures</a>&nbsp;page.</p></details>
+<details><summary><h3>What does it cost?</h3></summary><div class="ans"><p>Founding Member pricing ($14.95/month or $149/year) is available for the first 30 paid subscriptions (monthly and yearly combined) and stays locked while your subscription remains active without a break. Subscriptions renew automatically until you cancel, and yearly plans include a 30–60 day renewal reminder. See our <a href="terms/">Terms of Service</a> for full renewal and 7-day refund details.</p></div></details>
+<details><summary><h3>How is this different from the state&nbsp;registry?</h3></summary><div class="ans"><p>The registry is our main source. Suppliers who register with the state can also get the registry’s own email alerts, matched to the commodity codes they choose. PeachBids adds:</p><ul><li>52 local public bid pages (counties, cities, school districts, and local authorities), where bids under $100,000 don’t have to go to the registry</li><li>Cleaning and grounds work only, with duplicates removed</li><li>A one-line scope, due date, and days left on each listing</li><li>A morning coverage line showing every source checked and reached</li></ul><p>The full source list is on our <a href="coverage/">coverage page</a>, and our <a href="guide/">Georgia Bid Guide</a> explains how state and local posting rules work.</p></div></details>
 <details><summary><h3>Will I get bids from large metro counties and cities?</h3></summary><p>Some agencies post bids on vendor platforms PeachBids doesn’t read. Georgia law requires counties, cities and school boards to post bids for goods or services of $100,000 or more on the state registry, which we read every weekday. Other bids posted only on those platforms won’t appear, so check the agencies you bid with directly.</p></details>
-<details><summary><h3>Which areas will you cover, and can I choose?</h3></summary><div class="ans"><p>Georgia only to start.</p><p>Not at launch.</p></div></details>
-<details><summary><h3>Will you help write bids?</h3></summary><p>No. Each listing will link to the original posting. We don&#8217;t write bids or give legal&nbsp;advice.</p></details>
+<details><summary><h3>Which areas do you cover, and can I choose?</h3></summary><p>We cover Georgia only. You can’t filter by county at launch.</p></details>
+<details><summary><h3>Will you help write bids?</h3></summary><p>No. Each listing links to the original posting. We don&#8217;t write bids or give legal&nbsp;advice.</p></details>
 </div>
 </div></section>
-<section class="wb" aria-labelledby="who"><div class="wrap"><div class="wcard"><div class="wn"><h2 id="who">Who&#8217;s&nbsp;behind PeachBids</h2><p>I’m Michael, and I run a small business in metro Atlanta. For a contractor running a lean operation, every hour spent hunting down leads is an hour not spent pricing jobs, managing crews or getting paid.</p><p>Georgia’s public cleaning and grounds bids are spread across dozens of state, county, city and school board websites. I’m building PeachBids so a local contractor doesn’t need a <span class="nw">full-time</span> desk job just to see what’s out for bid.</p><p>Which counties are you currently checking? Email me at <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a>&nbsp;— I read every&nbsp;note.</p></div><div class="wbs"><form action="https://buttondown.com/api/emails/embed-subscribe/peachbids" method="post"><label class="fl" for="bd-email-2">Join the waitlist for early access</label><input class="fi" id="bd-email-2" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="you@company.com"><input type="hidden" value="1" name="embed"><button class="btn" type="submit">Join the waitlist</button></form><p class="note">Check your inbox for the confirmation link. Unsubscribe any time.</p></div></div></div></section>
+<section class="wb" aria-labelledby="who"><div class="wrap"><div class="wcard"><div class="wn"><h2 id="who">Who&#8217;s&nbsp;behind PeachBids</h2><p>I’m Michael, and I run a small business in metro Atlanta. For a contractor running a lean operation, every hour spent hunting down leads is an hour not spent pricing jobs, managing crews or getting paid.</p><p>Georgia’s public cleaning and grounds bids are spread across dozens of state, county, city and school board websites. I built PeachBids so a local contractor doesn’t need a <span class="nw">full-time</span> desk job just to see what’s out for bid.</p><p>Which counties are you currently checking? Email me at <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a>. I read every&nbsp;note.</p></div><div class="wbs"><form action="https://buttondown.com/api/emails/embed-subscribe/peachbids" method="post"><label class="fl" for="bd-email-2">Sign up for the free Monday sample</label><input class="fi" id="bd-email-2" type="email" name="email" autocomplete="email" inputmode="email" required placeholder="you@company.com"><input type="hidden" value="1" name="embed"><button class="btn" type="submit">Join the waitlist</button></form><p class="note">Check your inbox for the confirmation link. Unsubscribe any time.</p></div></div></div></section>
 <div class="dock" aria-hidden="true" inert><a class="btn" tabindex="-1" href="#signup">Join the waitlist</a></div><script>(function(){var d=document.querySelector(".dock"),h=document.querySelector("[data-hero-cta]");if(!d||!h||!("IntersectionObserver" in window))return;var a=d.querySelector("a"),want=false,tid=null;function clear(){if(tid){clearTimeout(tid);tid=null}}function reduce(){return window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches}function dur(){var s=getComputedStyle(d).transitionDuration.split(",")[0],n=parseFloat(s);return n?(s.indexOf("ms")>=0?n:n*1000):0}function landed(){var t=getComputedStyle(d).transform;return d.classList.contains("on")&&(t==="none"||t==="matrix(1, 0, 0, 1, 0, 0)")}function lock(){clear();d.setAttribute("aria-hidden","true");d.inert=true;a.tabIndex=-1;if(document.activeElement===a)a.blur()}function unlock(){if(!want)return;a.tabIndex=0;d.setAttribute("aria-hidden","false");d.inert=false}function arm(){if(reduce()||dur()===0||landed()){unlock();return}clear();tid=setTimeout(function(){tid=null;unlock()},300)}d.addEventListener("transitionend",function(e){if(e.target!==d||e.propertyName!=="transform")return;if(want){clear();unlock()}});new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v){want=false;d.classList.remove("on");lock()}else{want=true;if(landed()){unlock();return}lock();d.classList.add("on");arm()}}).observe(h)})()</script>
 </main>
 <footer><div class="wrap grid">

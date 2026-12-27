@@ -29,6 +29,11 @@ a[href^="mailto:"]::after{content:"";position:absolute;left:0;right:0;top:-12px;
 @media(max-width:349px){.wrap{padding-left:12px;padding-right:12px}.doc h1{letter-spacing:-.02em}}@media(max-width:374px){h2{letter-spacing:-.02em}}h1,h2,h3{overflow-wrap:anywhere}.keep{display:inline-block;max-width:100%;min-width:0;overflow-wrap:anywhere;vertical-align:baseline}
 /* r7 (Ottava t574u): cancel link is a shrink-wrapped block (display:table) with 8px margin-top; trailing period removed. max-width:100% lets the phrase wrap at 200% zoom instead of overflowing. */
 .doc p.cxl a.cxa{display:table;margin-top:8px;max-width:100%}
+
+/* 2026-12-27 post-Prove fixes: tap targets, off-scale spacing, skip-link focus contrast. */
+.doc p a,.doc li a{display:inline-block;min-height:44px;line-height:44px;margin-block:-12px}
+footer .ct a{display:inline-block;padding:12px;margin:-12px;line-height:24px}
+.skip:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #fff,0 0 0 9px #14213A}
 </style>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap"><a class="mark" href="/" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a><a class="btn sm" href="/#signup">Join the waitlist</a></div></header>
@@ -39,7 +44,7 @@ a[href^="mailto:"]::after{content:"";position:absolute;left:0;right:0;top:-12px;
 <p>Email <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a></p>
 <p>It helps to tell us which Georgia counties you bid in and your trade, such as janitorial, custodial, floor care, landscaping or grounds maintenance.</p></section>
 <section aria-labelledby="billing"><h2 id="billing">Billing</h2>
-<p class="cxl">Paid subscriptions aren&#8217;t open yet. Once they are, Stripe will process payments, and your payment receipts will come from Stripe by email. To cancel a subscription, use this cancellation email link from the address on your&nbsp;account: <a class="cxa" href="mailto:hello@peachbids.com?subject=Cancel%20my%20PeachBids%20subscription">Cancel my PeachBids subscription</a></p>
+<p class="cxl">Stripe processes paid subscriptions, and your payment receipts come from Stripe by email. To cancel a subscription, use this cancellation email link from the address on your&nbsp;account: <a class="cxa" href="mailto:hello@peachbids.com?subject=Cancel%20my%20PeachBids%20subscription">Cancel my PeachBids subscription</a></p>
 <p>If you cancel within 7 days of your first payment, email us and we will refund that first payment in full. Otherwise, payments are not refundable, and we don't refund partial periods. If we stop offering PeachBids, we will refund the unused part of any period you have paid for. Refunds go back to your original payment method; your card issuer may take several days to show them. This refund promise is made by <span class="keep">Ottava&nbsp;Ventures&nbsp;LLC</span>.</p>
 <p>These refund terms also appear in our <a href="/terms/#refunds">Terms of Service</a>.</p>
 <p>How Stripe handles your payment details is on our <a href="/privacy/">Privacy &amp; disclosures</a>&nbsp;page.</p></section>
@@ -50,11 +55,13 @@ a[href^="mailto:"]::after{content:"";position:absolute;left:0;right:0;top:-12px;
 <p>If a bid we list has a wrong date, a broken link or isn&#8217;t cleaning or grounds work, email <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a> with the bid title and the agency. We&#8217;ll check the original posting and correct the listing if it&#8217;s&nbsp;wrong.</p></section>
 <section aria-labelledby="limits"><h2 id="limits">What we can&#8217;t help with</h2>
 <p>We can&#8217;t write bids for you or give legal advice. Before you bid, confirm the scope, licensing and eligibility rules in the agency&#8217;s original&nbsp;posting.</p></section>
+<section aria-labelledby="a11y"><h2 id="a11y">Accessibility</h2>
+<p>We aim to keep PeachBids readable and usable across phones, desktops, and assistive technologies. If you run into an accessibility issue on the site or in our emails, email <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a> and we&#8217;ll work to fix&nbsp;it.</p></section>
 <a class="back" href="/">← Back to the PeachBids home page</a>
 </main>
 <footer><div class="wrap grid">
 <div><a class="mark" href="/" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a>
-<ul class="fnav"><li><a href="/privacy/">Privacy &amp; disclosures</a></li><li class="fnav-pair"><a href="/support/" aria-current="page">Support</a><a href="/terms/">Terms</a></li></ul></div>
+<ul class="fnav"><li><a href="/coverage/">Coverage</a></li><li><a href="/guide/">Guide</a></li><li><a href="/privacy/">Privacy &amp; disclosures</a></li><li class="fnav-pair"><a href="/support/" aria-current="page">Support</a><a href="/terms/">Terms</a></li></ul></div>
 <div class="fl">
 <p class="ct">Contact: <a href="mailto:hello@peachbids.com"><span class="keep">hello@peachbids.com</span></a></p>
 <p class="addr"><span class="addr-entity">PeachBids is a service of <span class="keep">Ottava&nbsp;Ventures&nbsp;LLC</span>.</span><span class="addr-street">2700 Cumberland Pkwy SE, Ste&nbsp;410 #229, Atlanta,&nbsp;<span class="keep">GA&nbsp;30339</span></span></p>
