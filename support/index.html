@@ -31,12 +31,16 @@ a[href^="mailto:"]::after{content:"";position:absolute;left:0;right:0;top:-12px;
 .doc p.cxl a.cxa{display:table;margin-top:8px;max-width:100%}
 
 /* 2026-12-27 post-Prove fixes: tap targets, off-scale spacing, skip-link focus contrast. */
-.doc p a,.doc li a{display:inline-block;min-height:44px;line-height:44px;margin-block:-12px}
+.doc p a,.doc li a{display:inline;line-height:inherit;min-height:0;margin-block:0;position:relative}.doc p a::after,.doc li a::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;margin-top:-22px}
 footer .ct a{display:inline-block;padding:12px;margin:-12px;line-height:24px}
 .skip:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #fff,0 0 0 9px #14213A}
+
+/* 2026-12-28 t900u: keep short inline links on one line so the 44px tap overlay stays centered; long source-list links may still wrap. */
+.doc p a,.doc li a,.guide .body p a,.cmp-list a,.cmp-limit a,.pr-fine a,.hero .fine a,.calls p a,.faq details p a,.wn p a,.who p a,.fnav a{white-space:nowrap}
+.guide .srcl a{white-space:normal}
 </style>
 </head><body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap"><a class="mark" href="/" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a><a class="btn sm" href="/#signup">Join the waitlist</a></div></header>
+<header><div class="wrap"><a class="mark" href="/" aria-label="PeachBids home"><span class="wm"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="18" r="11" fill="#f2a07b"/><path d="M16 7c0 6 0 16 0 22" stroke="#0f1a2b" stroke-width="1.4" opacity=".35"/><path d="M16 7c3-4 8-4 10-3-2 4-6 5-10 3z" fill="#7fb38f"/></svg>PeachBids</span></a><a class="btn sm" href="/#signup">Get free sample</a></div></header>
 <main id="main" class="wrap doc">
 <h1>Support</h1>
 <p class="lede">Questions, billing and&nbsp;corrections</p>
